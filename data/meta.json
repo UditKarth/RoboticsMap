@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-30",
-  "total_papers": 1246,
-  "total_institutions": 2875,
+  "last_updated": "2026-12-01",
+  "total_papers": 1263,
+  "total_institutions": 2889,
   "date_range": {
     "from": "2018-01-01",
     "to": "2026-01-01"
@@ -9,7 +9,7 @@
   "papers_by_country": [
     {
       "country_code": "US",
-      "paper_count": 332
+      "paper_count": 337
     },
     {
       "country_code": "CN",
@@ -17,27 +17,27 @@
     },
     {
       "country_code": "GB",
-      "paper_count": 166
+      "paper_count": 168
     },
     {
       "country_code": "DE",
-      "paper_count": 138
+      "paper_count": 140
     },
     {
       "country_code": "AU",
-      "paper_count": 116
+      "paper_count": 117
     },
     {
       "country_code": "CA",
-      "paper_count": 89
+      "paper_count": 90
     },
     {
       "country_code": "FR",
-      "paper_count": 85
+      "paper_count": 86
     },
     {
       "country_code": "ES",
-      "paper_count": 78
+      "paper_count": 79
     },
     {
       "country_code": "NL",
@@ -45,7 +45,7 @@
     },
     {
       "country_code": "IT",
-      "paper_count": 70
+      "paper_count": 73
     },
     {
       "country_code": "CH",
@@ -57,7 +57,7 @@
     },
     {
       "country_code": "IN",
-      "paper_count": 59
+      "paper_count": 60
     },
     {
       "country_code": "BR",
@@ -69,7 +69,7 @@
     },
     {
       "country_code": "BE",
-      "paper_count": 44
+      "paper_count": 46
     },
     {
       "country_code": "NO",
@@ -188,6 +188,10 @@
       "paper_count": 8
     },
     {
+      "country_code": "PA",
+      "paper_count": 8
+    },
+    {
       "country_code": "NG",
       "paper_count": 8
     },
@@ -205,10 +209,6 @@
     },
     {
       "country_code": "PE",
-      "paper_count": 7
-    },
-    {
-      "country_code": "PA",
       "paper_count": 7
     },
     {
@@ -497,6 +497,10 @@
     },
     {
       "country_code": "MD",
+      "paper_count": 1
+    },
+    {
+      "country_code": "LU",
       "paper_count": 1
     },
     {
