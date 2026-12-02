@@ -5560,6 +5560,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I205746353",
+    "name": "University of Dhaka",
+    "lat": 23.7104,
+    "lng": 90.40744,
+    "country_code": "BD",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I205747304",
     "name": "Institut National Polytechnique de Toulouse",
     "lat": 43.60426,
@@ -11773,14 +11781,6 @@
     "lat": -31.95224,
     "lng": 115.8614,
     "country_code": "AU",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I205746353",
-    "name": "University of Dhaka",
-    "lat": 23.7104,
-    "lng": 90.40744,
-    "country_code": "BD",
     "paper_count": 1
   },
   {

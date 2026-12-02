@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01",
-  "total_papers": 1263,
+  "last_updated": "2026-12-02",
+  "total_papers": 1265,
   "total_institutions": 2889,
   "date_range": {
     "from": "2018-01-01",
@@ -100,11 +100,11 @@
       "paper_count": 24
     },
     {
-      "country_code": "HK",
-      "paper_count": 23
+      "country_code": "BD",
+      "paper_count": 24
     },
     {
-      "country_code": "BD",
+      "country_code": "HK",
       "paper_count": 23
     },
     {
