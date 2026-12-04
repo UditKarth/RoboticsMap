@@ -1224,6 +1224,14 @@
     "paper_count": 6
   },
   {
+    "id": "https://openalex.org/I121980950",
+    "name": "Utah State University",
+    "lat": 41.73548889160156,
+    "lng": -111.83438873291016,
+    "country_code": "US",
+    "paper_count": 6
+  },
+  {
     "id": "https://openalex.org/I131249849",
     "name": "Oregon State University",
     "lat": 44.56457,
@@ -1541,14 +1549,6 @@
     "lat": -27.46794,
     "lng": 153.02809,
     "country_code": "AU",
-    "paper_count": 5
-  },
-  {
-    "id": "https://openalex.org/I121980950",
-    "name": "Utah State University",
-    "lat": 41.73548889160156,
-    "lng": -111.83438873291016,
-    "country_code": "US",
     "paper_count": 5
   },
   {
@@ -2920,11 +2920,27 @@
     "paper_count": 3
   },
   {
+    "id": "https://openalex.org/I103531236",
+    "name": "Boston College",
+    "lat": 42.35843,
+    "lng": -71.05977,
+    "country_code": "US",
+    "paper_count": 3
+  },
+  {
     "id": "https://openalex.org/I106157433",
     "name": "University of Kassel",
     "lat": 51.31667,
     "lng": 9.5,
     "country_code": "DE",
+    "paper_count": 3
+  },
+  {
+    "id": "https://openalex.org/I106745318",
+    "name": "NOAA National Marine Fisheries Service",
+    "lat": 38.99066925048828,
+    "lng": -77.02609252929688,
+    "country_code": "US",
     "paper_count": 3
   },
   {
@@ -3157,6 +3173,14 @@
     "lat": 50.85044860839844,
     "lng": 4.348780155181885,
     "country_code": "BE",
+    "paper_count": 3
+  },
+  {
+    "id": "https://openalex.org/I137902535",
+    "name": "North Carolina State University",
+    "lat": 35.7721,
+    "lng": -78.63861,
+    "country_code": "US",
     "paper_count": 3
   },
   {
@@ -4352,26 +4376,10 @@
     "paper_count": 2
   },
   {
-    "id": "https://openalex.org/I103531236",
-    "name": "Boston College",
-    "lat": 42.35843,
-    "lng": -71.05977,
-    "country_code": "US",
-    "paper_count": 2
-  },
-  {
     "id": "https://openalex.org/I106165777",
     "name": "University of Central Florida",
     "lat": 28.53834,
     "lng": -81.37924,
-    "country_code": "US",
-    "paper_count": 2
-  },
-  {
-    "id": "https://openalex.org/I106745318",
-    "name": "NOAA National Marine Fisheries Service",
-    "lat": 38.99066925048828,
-    "lng": -77.02609252929688,
     "country_code": "US",
     "paper_count": 2
   },
@@ -4789,14 +4797,6 @@
     "lat": 32.086334228515625,
     "lng": 118.76039123535156,
     "country_code": "CN",
-    "paper_count": 2
-  },
-  {
-    "id": "https://openalex.org/I137902535",
-    "name": "North Carolina State University",
-    "lat": 35.7721,
-    "lng": -78.63861,
-    "country_code": "US",
     "paper_count": 2
   },
   {
@@ -6581,6 +6581,14 @@
     "lat": 50.85045,
     "lng": 4.34878,
     "country_code": "BE",
+    "paper_count": 2
+  },
+  {
+    "id": "https://openalex.org/I4210136404",
+    "name": "Gr\u00f8nlands Naturinstitut",
+    "lat": 64.18347,
+    "lng": -51.72157,
+    "country_code": "GL",
     "paper_count": 2
   },
   {
@@ -9100,6 +9108,14 @@
     "name": "Bucknell University",
     "lat": 40.96453094482422,
     "lng": -76.88440704345703,
+    "country_code": "US",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I1312857945",
+    "name": "Natural Resources Defense Council",
+    "lat": 40.74057388305664,
+    "lng": -73.99340057373047,
     "country_code": "US",
     "paper_count": 1
   },
@@ -17368,6 +17384,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4210130095",
+    "name": "Vermont Law and Graduate School",
+    "lat": 43.8209,
+    "lng": -72.52121,
+    "country_code": "US",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4210130277",
     "name": "National Archaeological Museum of Spain",
     "lat": 40.416500091552734,
@@ -17861,14 +17885,6 @@
     "lat": 30.452951431274414,
     "lng": -91.18891906738281,
     "country_code": "US",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I4210136404",
-    "name": "Gr\u00f8nlands Naturinstitut",
-    "lat": 64.18347,
-    "lng": -51.72157,
-    "country_code": "GL",
     "paper_count": 1
   },
   {
