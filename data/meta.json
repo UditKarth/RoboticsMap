@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-07",
-  "total_papers": 1265,
-  "total_institutions": 2891,
+  "last_updated": "2026-12-08",
+  "total_papers": 1266,
+  "total_institutions": 2903,
   "date_range": {
     "from": "2018-01-01",
     "to": "2026-01-01"
@@ -9,7 +9,7 @@
   "papers_by_country": [
     {
       "country_code": "US",
-      "paper_count": 339
+      "paper_count": 340
     },
     {
       "country_code": "CN",
@@ -60,16 +60,16 @@
       "paper_count": 60
     },
     {
+      "country_code": "JP",
+      "paper_count": 55
+    },
+    {
       "country_code": "BR",
       "paper_count": 55
     },
     {
-      "country_code": "JP",
-      "paper_count": 54
-    },
-    {
       "country_code": "BE",
-      "paper_count": 46
+      "paper_count": 47
     },
     {
       "country_code": "NO",
@@ -204,6 +204,10 @@
       "paper_count": 8
     },
     {
+      "country_code": "CO",
+      "paper_count": 8
+    },
+    {
       "country_code": "SG",
       "paper_count": 7
     },
@@ -213,10 +217,6 @@
     },
     {
       "country_code": "KE",
-      "paper_count": 7
-    },
-    {
-      "country_code": "CO",
       "paper_count": 7
     },
     {
