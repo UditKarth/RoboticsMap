@@ -13,7 +13,7 @@
     "lat": 48.85341,
     "lng": 2.3488,
     "country_code": "FR",
-    "paper_count": 52
+    "paper_count": 53
   },
   {
     "id": "https://openalex.org/I4210165038",
@@ -192,11 +192,27 @@
     "paper_count": 14
   },
   {
+    "id": "https://openalex.org/I177877127",
+    "name": "The University of Western Australia",
+    "lat": -31.95224,
+    "lng": 115.8614,
+    "country_code": "AU",
+    "paper_count": 14
+  },
+  {
     "id": "https://openalex.org/I188538660",
     "name": "University of Colorado Boulder",
     "lat": 40.014991760253906,
     "lng": -105.27055358886719,
     "country_code": "US",
+    "paper_count": 14
+  },
+  {
+    "id": "https://openalex.org/I47508984",
+    "name": "Imperial College London",
+    "lat": 51.50853,
+    "lng": -0.12574,
+    "country_code": "GB",
     "paper_count": 14
   },
   {
@@ -232,19 +248,19 @@
     "paper_count": 13
   },
   {
-    "id": "https://openalex.org/I177877127",
-    "name": "The University of Western Australia",
-    "lat": -31.95224,
-    "lng": 115.8614,
-    "country_code": "AU",
-    "paper_count": 13
-  },
-  {
     "id": "https://openalex.org/I187531555",
     "name": "Lund University",
     "lat": 55.705841064453125,
     "lng": 13.193209648132324,
     "country_code": "SE",
+    "paper_count": 13
+  },
+  {
+    "id": "https://openalex.org/I201448701",
+    "name": "University of Washington",
+    "lat": 47.60621,
+    "lng": -122.33207,
+    "country_code": "US",
     "paper_count": 13
   },
   {
@@ -261,14 +277,6 @@
     "lat": 39.907501220703125,
     "lng": 116.39723205566406,
     "country_code": "CN",
-    "paper_count": 13
-  },
-  {
-    "id": "https://openalex.org/I47508984",
-    "name": "Imperial College London",
-    "lat": 51.50853,
-    "lng": -0.12574,
-    "country_code": "GB",
     "paper_count": 13
   },
   {
@@ -304,11 +312,11 @@
     "paper_count": 12
   },
   {
-    "id": "https://openalex.org/I201448701",
-    "name": "University of Washington",
-    "lat": 47.60621,
-    "lng": -122.33207,
-    "country_code": "US",
+    "id": "https://openalex.org/I31746571",
+    "name": "UNSW Sydney",
+    "lat": -33.86785,
+    "lng": 151.20732,
+    "country_code": "AU",
     "paper_count": 12
   },
   {
@@ -317,6 +325,14 @@
     "lat": 53.38297,
     "lng": -1.4659,
     "country_code": "GB",
+    "paper_count": 12
+  },
+  {
+    "id": "https://openalex.org/I92446798",
+    "name": "Colorado State University",
+    "lat": 40.58526,
+    "lng": -105.08442,
+    "country_code": "US",
     "paper_count": 12
   },
   {
@@ -341,6 +357,14 @@
     "lat": 48.20849,
     "lng": 16.37208,
     "country_code": "AT",
+    "paper_count": 11
+  },
+  {
+    "id": "https://openalex.org/I1342547582",
+    "name": "Environment and Climate Change Canada",
+    "lat": 45.41117,
+    "lng": -75.69812,
+    "country_code": "CA",
     "paper_count": 11
   },
   {
@@ -376,14 +400,6 @@
     "paper_count": 11
   },
   {
-    "id": "https://openalex.org/I31746571",
-    "name": "UNSW Sydney",
-    "lat": -33.86785,
-    "lng": 151.20732,
-    "country_code": "AU",
-    "paper_count": 11
-  },
-  {
     "id": "https://openalex.org/I4210151987",
     "name": "Ministry of Agriculture and Rural Affairs",
     "lat": 39.9075,
@@ -416,14 +432,6 @@
     "paper_count": 11
   },
   {
-    "id": "https://openalex.org/I92446798",
-    "name": "Colorado State University",
-    "lat": 40.58526,
-    "lng": -105.08442,
-    "country_code": "US",
-    "paper_count": 11
-  },
-  {
     "id": "https://openalex.org/I1281210470",
     "name": "CSIRO Oceans and Atmosphere",
     "lat": -35.28346,
@@ -437,14 +445,6 @@
     "lat": 46.95048904418945,
     "lng": 7.438118934631348,
     "country_code": "CH",
-    "paper_count": 10
-  },
-  {
-    "id": "https://openalex.org/I1342547582",
-    "name": "Environment and Climate Change Canada",
-    "lat": 45.41117,
-    "lng": -75.69812,
-    "country_code": "CA",
     "paper_count": 10
   },
   {
@@ -848,6 +848,14 @@
     "paper_count": 8
   },
   {
+    "id": "https://openalex.org/I4210089289",
+    "name": "Estaci\u00f3n Biol\u00f3gica de Do\u00f1ana",
+    "lat": 37.38283157348633,
+    "lng": -5.973169803619385,
+    "country_code": "ES",
+    "paper_count": 8
+  },
+  {
     "id": "https://openalex.org/I4210092773",
     "name": "UK Centre for Ecology & Hydrology",
     "lat": 51.59982,
@@ -1101,14 +1109,6 @@
     "lat": 41.85003,
     "lng": -87.65005,
     "country_code": "US",
-    "paper_count": 7
-  },
-  {
-    "id": "https://openalex.org/I4210089289",
-    "name": "Estaci\u00f3n Biol\u00f3gica de Do\u00f1ana",
-    "lat": 37.38283157348633,
-    "lng": -5.973169803619385,
-    "country_code": "ES",
     "paper_count": 7
   },
   {
@@ -1392,6 +1392,14 @@
     "paper_count": 6
   },
   {
+    "id": "https://openalex.org/I2799614521",
+    "name": "Royal Botanic Gardens, Kew",
+    "lat": 51.50852966308594,
+    "lng": -0.12574000656604767,
+    "country_code": "GB",
+    "paper_count": 6
+  },
+  {
     "id": "https://openalex.org/I31683504",
     "name": "Beijing Forestry University",
     "lat": 39.907501220703125,
@@ -1656,6 +1664,14 @@
     "paper_count": 5
   },
   {
+    "id": "https://openalex.org/I151201029",
+    "name": "Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas",
+    "lat": -34.61315,
+    "lng": -58.37723,
+    "country_code": "AR",
+    "paper_count": 5
+  },
+  {
     "id": "https://openalex.org/I151746483",
     "name": "University of Waterloo",
     "lat": 43.4668,
@@ -1773,14 +1789,6 @@
     "lat": 40.8105583190918,
     "lng": 111.6522216796875,
     "country_code": "CN",
-    "paper_count": 5
-  },
-  {
-    "id": "https://openalex.org/I2799614521",
-    "name": "Royal Botanic Gardens, Kew",
-    "lat": 51.50852966308594,
-    "lng": -0.12574000656604767,
-    "country_code": "GB",
     "paper_count": 5
   },
   {
@@ -1909,6 +1917,14 @@
     "lat": 41.388790130615234,
     "lng": 2.158989906311035,
     "country_code": "ES",
+    "paper_count": 5
+  },
+  {
+    "id": "https://openalex.org/I4210154133",
+    "name": "Instituto de Ecolog\u00eda",
+    "lat": 19.53124,
+    "lng": -96.91589,
+    "country_code": "MX",
     "paper_count": 5
   },
   {
@@ -2336,14 +2352,6 @@
     "paper_count": 4
   },
   {
-    "id": "https://openalex.org/I151201029",
-    "name": "Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas",
-    "lat": -34.61315,
-    "lng": -58.37723,
-    "country_code": "AR",
-    "paper_count": 4
-  },
-  {
     "id": "https://openalex.org/I153648349",
     "name": "University of Leicester",
     "lat": 52.63859939575195,
@@ -2768,14 +2776,6 @@
     "paper_count": 4
   },
   {
-    "id": "https://openalex.org/I4210154133",
-    "name": "Instituto de Ecolog\u00eda",
-    "lat": 19.53124,
-    "lng": -96.91589,
-    "country_code": "MX",
-    "paper_count": 4
-  },
-  {
     "id": "https://openalex.org/I4210154188",
     "name": "Laboratoire d'Oc\u00e9anographie et du Climat : Exp\u00e9rimentations et Approches Num\u00e9riques",
     "lat": 48.85341,
@@ -2821,6 +2821,14 @@
     "lat": 39.907501220703125,
     "lng": 116.39723205566406,
     "country_code": "CN",
+    "paper_count": 4
+  },
+  {
+    "id": "https://openalex.org/I4387153223",
+    "name": "State Key Laboratory of Urban and Regional Ecology",
+    "lat": 39.907501220703125,
+    "lng": 116.39723205566406,
+    "country_code": "",
     "paper_count": 4
   },
   {
@@ -3608,11 +3616,35 @@
     "paper_count": 3
   },
   {
+    "id": "https://openalex.org/I34771391",
+    "name": "University of Cyprus",
+    "lat": 35.17531,
+    "lng": 33.3642,
+    "country_code": "CY",
+    "paper_count": 3
+  },
+  {
+    "id": "https://openalex.org/I35722693",
+    "name": "University of Hawaii at Hilo",
+    "lat": 19.699600219726562,
+    "lng": -155.08160400390625,
+    "country_code": "US",
+    "paper_count": 3
+  },
+  {
     "id": "https://openalex.org/I37461747",
     "name": "Wuhan University",
     "lat": 30.583330154418945,
     "lng": 114.26667022705078,
     "country_code": "CN",
+    "paper_count": 3
+  },
+  {
+    "id": "https://openalex.org/I39147953",
+    "name": "Universidad de C\u00e1diz",
+    "lat": 36.52672,
+    "lng": -6.2891,
+    "country_code": "ES",
     "paper_count": 3
   },
   {
@@ -3981,14 +4013,6 @@
     "lat": 32.75,
     "lng": 129.88333129882812,
     "country_code": "JP",
-    "paper_count": 3
-  },
-  {
-    "id": "https://openalex.org/I4387153223",
-    "name": "State Key Laboratory of Urban and Regional Ecology",
-    "lat": 39.907501220703125,
-    "lng": 116.39723205566406,
-    "country_code": "",
     "paper_count": 3
   },
   {
@@ -4592,6 +4616,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I130194489",
+    "name": "University of Alicante",
+    "lat": 38.34516906738281,
+    "lng": -0.48148998618125916,
+    "country_code": "ES",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I1302404375",
     "name": "CAB International",
     "lat": 51.59981918334961,
@@ -5056,6 +5088,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I161046081",
+    "name": "University of Freiburg",
+    "lat": 47.9959,
+    "lng": 7.85222,
+    "country_code": "DE",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I161296585",
     "name": "Tokyo University of Science",
     "lat": 35.6895,
@@ -5104,6 +5144,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I166401450",
+    "name": "Universidad Nacional de C\u00f3rdoba",
+    "lat": -31.40648,
+    "lng": -64.18853,
+    "country_code": "AR",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I167360494",
     "name": "University of Wuppertal",
     "lat": 51.25627136230469,
@@ -5141,6 +5189,14 @@
     "lat": 13.636002540588379,
     "lng": 79.39298248291016,
     "country_code": "IN",
+    "paper_count": 2
+  },
+  {
+    "id": "https://openalex.org/I170935008",
+    "name": "Pontif\u00edcia Universidade Cat\u00f3lica de Minas Gerais",
+    "lat": -19.92082977294922,
+    "lng": -43.93777847290039,
+    "country_code": "BR",
     "paper_count": 2
   },
   {
@@ -5293,6 +5349,14 @@
     "lat": 45.81444,
     "lng": 15.97798,
     "country_code": "HR",
+    "paper_count": 2
+  },
+  {
+    "id": "https://openalex.org/I182083151",
+    "name": "Universidad Rey Juan Carlos",
+    "lat": 40.416500091552734,
+    "lng": -3.7025599479675293,
+    "country_code": "ES",
     "paper_count": 2
   },
   {
@@ -5928,14 +5992,6 @@
     "paper_count": 2
   },
   {
-    "id": "https://openalex.org/I34771391",
-    "name": "University of Cyprus",
-    "lat": 35.17531,
-    "lng": 33.3642,
-    "country_code": "CY",
-    "paper_count": 2
-  },
-  {
     "id": "https://openalex.org/I348769827",
     "name": "Public Health England",
     "lat": 51.50852966308594,
@@ -5952,11 +6008,11 @@
     "paper_count": 2
   },
   {
-    "id": "https://openalex.org/I35722693",
-    "name": "University of Hawaii at Hilo",
-    "lat": 19.699600219726562,
-    "lng": -155.08160400390625,
-    "country_code": "US",
+    "id": "https://openalex.org/I35046152",
+    "name": "Universidade Federal do Rio Grande do Norte",
+    "lat": -5.795000076293945,
+    "lng": -35.20943832397461,
+    "country_code": "BR",
     "paper_count": 2
   },
   {
@@ -5981,14 +6037,6 @@
     "lat": 37.49223,
     "lng": 15.07041,
     "country_code": "IT",
-    "paper_count": 2
-  },
-  {
-    "id": "https://openalex.org/I39147953",
-    "name": "Universidad de C\u00e1diz",
-    "lat": 36.52672,
-    "lng": -6.2891,
-    "country_code": "ES",
     "paper_count": 2
   },
   {
@@ -6453,6 +6501,14 @@
     "lat": 47.21725,
     "lng": -1.55336,
     "country_code": "FR",
+    "paper_count": 2
+  },
+  {
+    "id": "https://openalex.org/I4210117018",
+    "name": "Forest Science and Technology Centre of Catalonia",
+    "lat": 41.99394989013672,
+    "lng": 1.5170600414276123,
+    "country_code": "ES",
     "paper_count": 2
   },
   {
@@ -7104,6 +7160,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I4405257300",
+    "name": "Hellenic Agricultural Organization - DIMITRA",
+    "lat": 37.98376,
+    "lng": 23.72784,
+    "country_code": "GR",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I4405257511",
     "name": "CSIRO Environment",
     "lat": -35.28346,
@@ -7280,6 +7344,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I59411706",
+    "name": "Adam Mickiewicz University in Pozna\u0144",
+    "lat": 52.40692,
+    "lng": 16.92993,
+    "country_code": "PL",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I59606676",
     "name": "Universidade Federal do Par\u00e1",
     "lat": -1.4558299779891968,
@@ -7309,6 +7381,14 @@
     "lat": 53.410579681396484,
     "lng": -2.977940082550049,
     "country_code": "GB",
+    "paper_count": 2
+  },
+  {
+    "id": "https://openalex.org/I63634437",
+    "name": "Universidad Aut\u00f3noma de Madrid",
+    "lat": 40.4165,
+    "lng": -3.70256,
+    "country_code": "ES",
     "paper_count": 2
   },
   {
@@ -7757,6 +7837,14 @@
     "lat": 33.45049,
     "lng": -88.81961,
     "country_code": "US",
+    "paper_count": 2
+  },
+  {
+    "id": "https://openalex.org/I99043593",
+    "name": "Macquarie University",
+    "lat": -33.86785,
+    "lng": 151.20732,
+    "country_code": "AU",
     "paper_count": 2
   },
   {
@@ -8752,6 +8840,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I127110123",
+    "name": "Universidade Estadual de Londrina",
+    "lat": -23.31028,
+    "lng": -51.16278,
+    "country_code": "BR",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I12789410",
     "name": "Ahmadu Bello University",
     "lat": 11.11128044128418,
@@ -9013,14 +9109,6 @@
     "lat": 69.6489,
     "lng": 18.95508,
     "country_code": "NO",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I130194489",
-    "name": "University of Alicante",
-    "lat": 38.34516906738281,
-    "lng": -0.48148998618125916,
-    "country_code": "ES",
     "paper_count": 1
   },
   {
@@ -9424,6 +9512,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I1331384533",
+    "name": "University of Hawaii System",
+    "lat": 21.30694,
+    "lng": -157.85833,
+    "country_code": "US",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I1331816111",
     "name": "Geoscience Australia",
     "lat": -35.2834587097168,
@@ -9685,6 +9781,14 @@
     "lat": 24.89904022216797,
     "lng": 91.87197875976562,
     "country_code": "BD",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I135437138",
+    "name": "Universidad del Quind\u00edo",
+    "lat": 4.53656,
+    "lng": -75.67263,
+    "country_code": "CO",
     "paper_count": 1
   },
   {
@@ -10408,14 +10512,6 @@
     "paper_count": 1
   },
   {
-    "id": "https://openalex.org/I161046081",
-    "name": "University of Freiburg",
-    "lat": 47.9959,
-    "lng": 7.85222,
-    "country_code": "DE",
-    "paper_count": 1
-  },
-  {
     "id": "https://openalex.org/I161103922",
     "name": "Philipps University of Marburg",
     "lat": 50.80904006958008,
@@ -10648,14 +10744,6 @@
     "paper_count": 1
   },
   {
-    "id": "https://openalex.org/I166401450",
-    "name": "Universidad Nacional de C\u00f3rdoba",
-    "lat": -31.40648,
-    "lng": -64.18853,
-    "country_code": "AR",
-    "paper_count": 1
-  },
-  {
     "id": "https://openalex.org/I166825849",
     "name": "Tampere University",
     "lat": 61.49911,
@@ -10773,14 +10861,6 @@
     "lat": 45.251670837402344,
     "lng": 19.83694076538086,
     "country_code": "RS",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I170935008",
-    "name": "Pontif\u00edcia Universidade Cat\u00f3lica de Minas Gerais",
-    "lat": -19.92082977294922,
-    "lng": -43.93777847290039,
-    "country_code": "BR",
     "paper_count": 1
   },
   {
@@ -11077,14 +11157,6 @@
     "lat": 37.79137420654297,
     "lng": -122.39643859863281,
     "country_code": "US",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I182083151",
-    "name": "Universidad Rey Juan Carlos",
-    "lat": 40.416500091552734,
-    "lng": -3.7025599479675293,
-    "country_code": "ES",
     "paper_count": 1
   },
   {
@@ -12376,6 +12448,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I2799513111",
+    "name": "Swiss Ornithological Institute",
+    "lat": 47.13577,
+    "lng": 8.19149,
+    "country_code": "CH",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I2799562678",
     "name": "Catalan Institute for Water Research",
     "lat": 41.98311,
@@ -12384,11 +12464,27 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I2799590898",
+    "name": "BirdLife Australia",
+    "lat": -37.8,
+    "lng": 144.96667,
+    "country_code": "AU",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I2799688433",
     "name": "Bat Conservation International",
     "lat": 30.340381622314453,
     "lng": -97.82879638671875,
     "country_code": "US",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I2799719156",
+    "name": "BirdLife International",
+    "lat": -1.2650610208511353,
+    "lng": 36.78666687011719,
+    "country_code": "KE",
     "paper_count": 1
   },
   {
@@ -13168,6 +13264,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I2802931824",
+    "name": "Institut Pprime",
+    "lat": 46.58261,
+    "lng": 0.34348,
+    "country_code": "FR",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I2802939387",
     "name": "Norwegian Institute for Water Research",
     "lat": 59.9127311706543,
@@ -13784,14 +13888,6 @@
     "paper_count": 1
   },
   {
-    "id": "https://openalex.org/I35046152",
-    "name": "Universidade Federal do Rio Grande do Norte",
-    "lat": -5.795000076293945,
-    "lng": -35.20943832397461,
-    "country_code": "BR",
-    "paper_count": 1
-  },
-  {
     "id": "https://openalex.org/I36001604",
     "name": "University of Peshawar",
     "lat": 34.007999420166016,
@@ -13893,6 +13989,14 @@
     "lat": 14.075937271118164,
     "lng": 100.61712646484375,
     "country_code": "TH",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I38552033",
+    "name": "Frederick University",
+    "lat": 35.17530822753906,
+    "lng": 33.364200592041016,
+    "country_code": "CY",
     "paper_count": 1
   },
   {
@@ -15088,6 +15192,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4210098910",
+    "name": "Centro de Estudos em Geografia e Ordenamento do Territorio",
+    "lat": 40.248985290527344,
+    "lng": -8.413076400756836,
+    "country_code": "PT",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4210099079",
     "name": "Institute of Intelligent Machines",
     "lat": 31.901731491088867,
@@ -15101,6 +15213,14 @@
     "lat": -43.536128997802734,
     "lng": 172.62460327148438,
     "country_code": "NZ",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I4210099125",
+    "name": "Development Initiatives",
+    "lat": 51.45271682739258,
+    "lng": -2.5852560997009277,
+    "country_code": "GB",
     "paper_count": 1
   },
   {
@@ -15429,6 +15549,14 @@
     "lat": 24.69866943359375,
     "lng": 46.73799133300781,
     "country_code": "SA",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I4210103518",
+    "name": "Eurofins (Netherlands)",
+    "lat": 51.970001220703125,
+    "lng": 5.666669845581055,
+    "country_code": "NL",
     "paper_count": 1
   },
   {
@@ -16400,14 +16528,6 @@
     "paper_count": 1
   },
   {
-    "id": "https://openalex.org/I4210117018",
-    "name": "Forest Science and Technology Centre of Catalonia",
-    "lat": 41.99394989013672,
-    "lng": 1.5170600414276123,
-    "country_code": "ES",
-    "paper_count": 1
-  },
-  {
     "id": "https://openalex.org/I4210117160",
     "name": "Adaptation et Diversit\u00e9 en Milieu Marin",
     "lat": 48.72381,
@@ -16928,6 +17048,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4210123493",
+    "name": "Biomedical Research and Innovation Institute of Cadiz",
+    "lat": 36.5089111328125,
+    "lng": -6.278223037719727,
+    "country_code": "ES",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4210123766",
     "name": "Jigjiga University",
     "lat": 9.358968734741211,
@@ -17125,6 +17253,14 @@
     "lat": 41.65605926513672,
     "lng": -0.8773400187492371,
     "country_code": "ES",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I4210125844",
+    "name": "Community Initiatives",
+    "lat": 37.79214096069336,
+    "lng": -122.40201568603516,
+    "country_code": "US",
     "paper_count": 1
   },
   {
@@ -19840,6 +19976,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4210162824",
+    "name": "Station d\u2019\u00c9cologie Th\u00e9orique et Exp\u00e9rimentale",
+    "lat": 42.96535,
+    "lng": 1.60705,
+    "country_code": "FR",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4210162857",
     "name": "Strategic Analysis (United States)",
     "lat": 38.88005828857422,
@@ -20384,6 +20528,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4387155609",
+    "name": "Dynamiques et \u00e9cologie des paysages agriforestiers",
+    "lat": 43.52822,
+    "lng": 1.48321,
+    "country_code": "FR",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4387155661",
     "name": "University of Mianwali",
     "lat": 32.57756042480469,
@@ -20861,14 +21013,6 @@
     "lat": 46.42082,
     "lng": 6.2701,
     "country_code": "CH",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I4405257300",
-    "name": "Hellenic Agricultural Organization - DIMITRA",
-    "lat": 37.98376,
-    "lng": 23.72784,
-    "country_code": "GR",
     "paper_count": 1
   },
   {
@@ -21888,14 +22032,6 @@
     "paper_count": 1
   },
   {
-    "id": "https://openalex.org/I59411706",
-    "name": "Adam Mickiewicz University in Pozna\u0144",
-    "lat": 52.40692,
-    "lng": 16.92993,
-    "country_code": "PL",
-    "paper_count": 1
-  },
-  {
     "id": "https://openalex.org/I59553526",
     "name": "Stony Brook University",
     "lat": 40.92565155029297,
@@ -21965,14 +22101,6 @@
     "lat": 61.05871,
     "lng": 28.18871,
     "country_code": "FI",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I63634437",
-    "name": "Universidad Aut\u00f3noma de Madrid",
-    "lat": 40.4165,
-    "lng": -3.70256,
-    "country_code": "ES",
     "paper_count": 1
   },
   {
@@ -23173,14 +23301,6 @@
     "lat": 40.714271545410156,
     "lng": -74.00596618652344,
     "country_code": "US",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I99043593",
-    "name": "Macquarie University",
-    "lat": -33.86785,
-    "lng": 151.20732,
-    "country_code": "AU",
     "paper_count": 1
   },
   {

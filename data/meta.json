@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-08",
-  "total_papers": 1266,
-  "total_institutions": 2903,
+  "last_updated": "2026-12-09",
+  "total_papers": 1267,
+  "total_institutions": 2918,
   "date_range": {
     "from": "2018-01-01",
     "to": "2026-01-01"
@@ -9,7 +9,7 @@
   "papers_by_country": [
     {
       "country_code": "US",
-      "paper_count": 340
+      "paper_count": 341
     },
     {
       "country_code": "CN",
@@ -17,31 +17,31 @@
     },
     {
       "country_code": "GB",
-      "paper_count": 168
+      "paper_count": 169
     },
     {
       "country_code": "DE",
-      "paper_count": 140
+      "paper_count": 141
     },
     {
       "country_code": "AU",
-      "paper_count": 117
+      "paper_count": 120
     },
     {
       "country_code": "CA",
-      "paper_count": 90
+      "paper_count": 91
     },
     {
       "country_code": "FR",
-      "paper_count": 86
+      "paper_count": 87
     },
     {
       "country_code": "ES",
-      "paper_count": 79
+      "paper_count": 80
     },
     {
       "country_code": "NL",
-      "paper_count": 76
+      "paper_count": 77
     },
     {
       "country_code": "IT",
@@ -49,7 +49,7 @@
     },
     {
       "country_code": "CH",
-      "paper_count": 64
+      "paper_count": 65
     },
     {
       "country_code": "SE",
@@ -60,11 +60,11 @@
       "paper_count": 60
     },
     {
-      "country_code": "JP",
-      "paper_count": 55
+      "country_code": "BR",
+      "paper_count": 56
     },
     {
-      "country_code": "BR",
+      "country_code": "JP",
       "paper_count": 55
     },
     {
@@ -133,11 +133,15 @@
     },
     {
       "country_code": "MX",
-      "paper_count": 16
+      "paper_count": 17
     },
     {
       "country_code": "IE",
       "paper_count": 16
+    },
+    {
+      "country_code": "PL",
+      "paper_count": 15
     },
     {
       "country_code": "IL",
@@ -156,24 +160,20 @@
       "paper_count": 14
     },
     {
-      "country_code": "PL",
+      "country_code": "EG",
       "paper_count": 14
     },
     {
-      "country_code": "EG",
-      "paper_count": 14
+      "country_code": "AR",
+      "paper_count": 13
     },
     {
       "country_code": "ID",
       "paper_count": 12
     },
     {
-      "country_code": "AR",
-      "paper_count": 12
-    },
-    {
       "country_code": "GR",
-      "paper_count": 11
+      "paper_count": 12
     },
     {
       "country_code": "TW",
@@ -181,6 +181,10 @@
     },
     {
       "country_code": "EE",
+      "paper_count": 9
+    },
+    {
+      "country_code": "CO",
       "paper_count": 9
     },
     {
@@ -196,6 +200,10 @@
       "paper_count": 8
     },
     {
+      "country_code": "KE",
+      "paper_count": 8
+    },
+    {
       "country_code": "IS",
       "paper_count": 8
     },
@@ -204,19 +212,11 @@
       "paper_count": 8
     },
     {
-      "country_code": "CO",
-      "paper_count": 8
-    },
-    {
       "country_code": "SG",
       "paper_count": 7
     },
     {
       "country_code": "PE",
-      "paper_count": 7
-    },
-    {
-      "country_code": "KE",
       "paper_count": 7
     },
     {
@@ -241,6 +241,10 @@
     },
     {
       "country_code": "KZ",
+      "paper_count": 5
+    },
+    {
+      "country_code": "CY",
       "paper_count": 5
     },
     {
@@ -273,10 +277,6 @@
     },
     {
       "country_code": "ET",
-      "paper_count": 4
-    },
-    {
-      "country_code": "CY",
       "paper_count": 4
     },
     {
