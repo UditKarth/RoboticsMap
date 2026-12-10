@@ -192,6 +192,14 @@
     "paper_count": 14
   },
   {
+    "id": "https://openalex.org/I134820265",
+    "name": "Consejo Superior de Investigaciones Cient\u00edficas",
+    "lat": 40.4165,
+    "lng": -3.70256,
+    "country_code": "ES",
+    "paper_count": 14
+  },
+  {
     "id": "https://openalex.org/I177877127",
     "name": "The University of Western Australia",
     "lat": -31.95224,
@@ -221,14 +229,6 @@
     "lat": 38.96872,
     "lng": -77.3411,
     "country_code": "US",
-    "paper_count": 13
-  },
-  {
-    "id": "https://openalex.org/I134820265",
-    "name": "Consejo Superior de Investigaciones Cient\u00edficas",
-    "lat": 40.4165,
-    "lng": -3.70256,
-    "country_code": "ES",
     "paper_count": 13
   },
   {
@@ -4256,6 +4256,14 @@
     "paper_count": 3
   },
   {
+    "id": "https://openalex.org/I79189158",
+    "name": "University of Castilla-La Mancha",
+    "lat": 38.98625946044922,
+    "lng": -3.929069995880127,
+    "country_code": "ES",
+    "paper_count": 3
+  },
+  {
     "id": "https://openalex.org/I79946792",
     "name": "Mu\u011fla University",
     "lat": 37.21807,
@@ -7517,14 +7525,6 @@
     "lat": 51.05089,
     "lng": 13.73832,
     "country_code": "DE",
-    "paper_count": 2
-  },
-  {
-    "id": "https://openalex.org/I79189158",
-    "name": "University of Castilla-La Mancha",
-    "lat": 38.98625946044922,
-    "lng": -3.929069995880127,
-    "country_code": "ES",
     "paper_count": 2
   },
   {
@@ -15872,6 +15872,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4210107500",
+    "name": "Instituto de Investigaci\u00f3n en Recursos Cineg\u00e9ticos",
+    "lat": 38.98625946044922,
+    "lng": -3.929069995880127,
+    "country_code": "ES",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4210107997",
     "name": "Finland University",
     "lat": 60.1698112487793,
@@ -19053,6 +19061,14 @@
     "lat": 38.579437255859375,
     "lng": 68.78997802734375,
     "country_code": "TJ",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I4210150255",
+    "name": "IREC",
+    "lat": 41.91443634033203,
+    "lng": 1.6855061054229736,
+    "country_code": "ES",
     "paper_count": 1
   },
   {
