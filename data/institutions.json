@@ -1264,6 +1264,14 @@
     "paper_count": 6
   },
   {
+    "id": "https://openalex.org/I133731052",
+    "name": "University of Helsinki",
+    "lat": 60.16952,
+    "lng": 24.93545,
+    "country_code": "FI",
+    "paper_count": 6
+  },
+  {
     "id": "https://openalex.org/I153718931",
     "name": "University of Ottawa",
     "lat": 45.41117,
@@ -1613,14 +1621,6 @@
     "lat": 44.95627212524414,
     "lng": -93.08402252197266,
     "country_code": "US",
-    "paper_count": 5
-  },
-  {
-    "id": "https://openalex.org/I133731052",
-    "name": "University of Helsinki",
-    "lat": 60.16952,
-    "lng": 24.93545,
-    "country_code": "FI",
     "paper_count": 5
   },
   {
@@ -7336,6 +7336,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I57093077",
+    "name": "Swinburne University of Technology",
+    "lat": -37.814,
+    "lng": 144.96332,
+    "country_code": "AU",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I59028903",
     "name": "Ocean University of China",
     "lat": 36.06488037109375,
@@ -7389,6 +7397,14 @@
     "lat": 53.410579681396484,
     "lng": -2.977940082550049,
     "country_code": "GB",
+    "paper_count": 2
+  },
+  {
+    "id": "https://openalex.org/I63548447",
+    "name": "Lappeenranta-Lahti University of Technology",
+    "lat": 61.05871,
+    "lng": 28.18871,
+    "country_code": "FI",
     "paper_count": 2
   },
   {
@@ -11829,6 +11845,14 @@
     "lat": 65.73079,
     "lng": -19.11164,
     "country_code": "IS",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I204593131",
+    "name": "College of Charleston",
+    "lat": 32.77656936645508,
+    "lng": -79.93092346191406,
+    "country_code": "US",
     "paper_count": 1
   },
   {
@@ -21128,6 +21152,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4405261238",
+    "name": "Fundaci\u00f3n Soy Conservaci\u00f3n",
+    "lat": 4.3324,
+    "lng": -75.82665,
+    "country_code": "CO",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4405261313",
     "name": "Donders Institute for Brain, Cognition and Behaviour",
     "lat": 51.8425,
@@ -21960,14 +21992,6 @@
     "paper_count": 1
   },
   {
-    "id": "https://openalex.org/I57093077",
-    "name": "Swinburne University of Technology",
-    "lat": -37.814,
-    "lng": 144.96332,
-    "country_code": "AU",
-    "paper_count": 1
-  },
-  {
     "id": "https://openalex.org/I57210546",
     "name": "European Centre for Disease Prevention and Control",
     "lat": 59.348609924316406,
@@ -22109,14 +22133,6 @@
     "lat": 42.88645,
     "lng": -78.87837,
     "country_code": "US",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I63548447",
-    "name": "Lappeenranta-Lahti University of Technology",
-    "lat": 61.05871,
-    "lng": 28.18871,
-    "country_code": "FI",
     "paper_count": 1
   },
   {
