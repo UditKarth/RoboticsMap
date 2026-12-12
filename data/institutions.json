@@ -3416,6 +3416,14 @@
     "paper_count": 3
   },
   {
+    "id": "https://openalex.org/I192398990",
+    "name": "Zagazig University",
+    "lat": 30.58768081665039,
+    "lng": 31.50200080871582,
+    "country_code": "EG",
+    "paper_count": 3
+  },
+  {
     "id": "https://openalex.org/I193531525",
     "name": "George Washington University",
     "lat": 38.89511,
@@ -5048,6 +5056,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I156216236",
+    "name": "Qassim University",
+    "lat": 26.325990676879883,
+    "lng": 43.974971771240234,
+    "country_code": "SA",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I157674565",
     "name": "University of Li\u00e8ge",
     "lat": 50.633731842041016,
@@ -5461,14 +5477,6 @@
     "lat": 53.744598388671875,
     "lng": -0.33524999022483826,
     "country_code": "GB",
-    "paper_count": 2
-  },
-  {
-    "id": "https://openalex.org/I192398990",
-    "name": "Zagazig University",
-    "lat": 30.58768081665039,
-    "lng": 31.50200080871582,
-    "country_code": "EG",
     "paper_count": 2
   },
   {
@@ -9160,6 +9168,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I130309236",
+    "name": "Kafrelsheikh University",
+    "lat": 31.11174,
+    "lng": 30.93991,
+    "country_code": "EG",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I1304256225",
     "name": "University of Wisconsin System",
     "lat": 43.07305,
@@ -10328,14 +10344,6 @@
     "paper_count": 1
   },
   {
-    "id": "https://openalex.org/I156216236",
-    "name": "Qassim University",
-    "lat": 26.325990676879883,
-    "lng": 43.974971771240234,
-    "country_code": "SA",
-    "paper_count": 1
-  },
-  {
     "id": "https://openalex.org/I156341307",
     "name": "Universidad de San Carlos de Guatemala",
     "lat": 14.64072,
@@ -10357,6 +10365,14 @@
     "lat": 43.06666946411133,
     "lng": 141.35000610351562,
     "country_code": "JP",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I156983542",
+    "name": "Jordan University of Science and Technology",
+    "lat": 32.55556,
+    "lng": 35.85,
+    "country_code": "JO",
     "paper_count": 1
   },
   {
@@ -12141,6 +12157,14 @@
     "lat": -26.20227,
     "lng": 28.04363,
     "country_code": "ZA",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I240666556",
+    "name": "Imam Mohammad ibn Saud Islamic University",
+    "lat": 24.68773,
+    "lng": 46.72185,
+    "country_code": "SA",
     "paper_count": 1
   },
   {
@@ -23301,6 +23325,14 @@
     "lat": 54.0,
     "lng": -6.416669845581055,
     "country_code": "IE",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I95634034",
+    "name": "Gazi University",
+    "lat": 39.91987,
+    "lng": 32.85427,
+    "country_code": "TR",
     "paper_count": 1
   },
   {
