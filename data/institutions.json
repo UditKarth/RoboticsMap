@@ -1952,6 +1952,14 @@
     "paper_count": 5
   },
   {
+    "id": "https://openalex.org/I4387153223",
+    "name": "State Key Laboratory of Urban and Regional Ecology",
+    "lat": 39.907501220703125,
+    "lng": 116.39723205566406,
+    "country_code": "",
+    "paper_count": 5
+  },
+  {
     "id": "https://openalex.org/I52357470",
     "name": "The Ohio State University",
     "lat": 39.96118,
@@ -2821,14 +2829,6 @@
     "lat": 39.907501220703125,
     "lng": 116.39723205566406,
     "country_code": "CN",
-    "paper_count": 4
-  },
-  {
-    "id": "https://openalex.org/I4387153223",
-    "name": "State Key Laboratory of Urban and Regional Ecology",
-    "lat": 39.907501220703125,
-    "lng": 116.39723205566406,
-    "country_code": "",
     "paper_count": 4
   },
   {
