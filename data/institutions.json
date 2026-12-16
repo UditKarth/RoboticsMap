@@ -88,6 +88,14 @@
     "paper_count": 18
   },
   {
+    "id": "https://openalex.org/I17974374",
+    "name": "Universidade de S\u00e3o Paulo",
+    "lat": -23.5475,
+    "lng": -46.63611,
+    "country_code": "BR",
+    "paper_count": 18
+  },
+  {
     "id": "https://openalex.org/I205783295",
     "name": "Cornell University",
     "lat": 42.44063,
@@ -102,14 +110,6 @@
     "lng": -3.527509927749634,
     "country_code": "GB",
     "paper_count": 18
-  },
-  {
-    "id": "https://openalex.org/I17974374",
-    "name": "Universidade de S\u00e3o Paulo",
-    "lat": -23.5475,
-    "lng": -46.63611,
-    "country_code": "BR",
-    "paper_count": 17
   },
   {
     "id": "https://openalex.org/I193662353",
@@ -680,6 +680,14 @@
     "paper_count": 8
   },
   {
+    "id": "https://openalex.org/I1280640908",
+    "name": "The Nature Conservancy",
+    "lat": 38.88100814819336,
+    "lng": -77.10427856445312,
+    "country_code": "US",
+    "paper_count": 8
+  },
+  {
     "id": "https://openalex.org/I128212801",
     "name": "Smithsonian Tropical Research Institute",
     "lat": 8.993599891662598,
@@ -965,14 +973,6 @@
     "lat": 52.158329010009766,
     "lng": 4.493060111999512,
     "country_code": "NL",
-    "paper_count": 7
-  },
-  {
-    "id": "https://openalex.org/I1280640908",
-    "name": "The Nature Conservancy",
-    "lat": 38.88100814819336,
-    "lng": -77.10427856445312,
-    "country_code": "US",
     "paper_count": 7
   },
   {
@@ -3120,6 +3120,14 @@
     "paper_count": 3
   },
   {
+    "id": "https://openalex.org/I1316901054",
+    "name": "Conservation International",
+    "lat": 38.88101,
+    "lng": -77.10428,
+    "country_code": "US",
+    "paper_count": 3
+  },
+  {
     "id": "https://openalex.org/I1319689352",
     "name": "Fisheries and Oceans Canada",
     "lat": 45.41117,
@@ -3365,6 +3373,14 @@
     "lat": 22.27832,
     "lng": 114.17469,
     "country_code": "HK",
+    "paper_count": 3
+  },
+  {
+    "id": "https://openalex.org/I177909021",
+    "name": "Universidade Federal de S\u00e3o Carlos",
+    "lat": -22.017499923706055,
+    "lng": -47.890830993652344,
+    "country_code": "BR",
     "paper_count": 3
   },
   {
@@ -4720,14 +4736,6 @@
     "paper_count": 2
   },
   {
-    "id": "https://openalex.org/I1316901054",
-    "name": "Conservation International",
-    "lat": 38.88101,
-    "lng": -77.10428,
-    "country_code": "US",
-    "paper_count": 2
-  },
-  {
     "id": "https://openalex.org/I1321430492",
     "name": "Gladstone Institutes",
     "lat": 37.76807403564453,
@@ -5309,14 +5317,6 @@
     "lat": 56.46913,
     "lng": -2.97489,
     "country_code": "GB",
-    "paper_count": 2
-  },
-  {
-    "id": "https://openalex.org/I177909021",
-    "name": "Universidade Federal de S\u00e3o Carlos",
-    "lat": -22.017499923706055,
-    "lng": -47.890830993652344,
-    "country_code": "BR",
     "paper_count": 2
   },
   {
@@ -7496,6 +7496,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I71715416",
+    "name": "Universidade Federal do ABC",
+    "lat": -23.663890838623047,
+    "lng": -46.538330078125,
+    "country_code": "BR",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I72951846",
     "name": "Washington State University",
     "lat": 46.73127,
@@ -7781,6 +7789,14 @@
     "lat": -29.8579,
     "lng": 31.0292,
     "country_code": "ZA",
+    "paper_count": 2
+  },
+  {
+    "id": "https://openalex.org/I95634034",
+    "name": "Gazi University",
+    "lat": 39.91987,
+    "lng": 32.85427,
+    "country_code": "TR",
     "paper_count": 2
   },
   {
@@ -16024,6 +16040,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4210109255",
+    "name": "SOS Mata Atl\u00e2ntica Foundation",
+    "lat": -23.547500610351562,
+    "lng": -46.6361083984375,
+    "country_code": "BR",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4210109457",
     "name": "LCC International University",
     "lat": 55.7068,
@@ -21504,6 +21528,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4405283539",
+    "name": "WWF-Brasil",
+    "lat": -15.77972,
+    "lng": -47.92972,
+    "country_code": "BR",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4405286207",
     "name": "Institute of Plant Science and Resources, Okayama University",
     "lat": 34.58333,
@@ -22416,14 +22448,6 @@
     "paper_count": 1
   },
   {
-    "id": "https://openalex.org/I71715416",
-    "name": "Universidade Federal do ABC",
-    "lat": -23.663890838623047,
-    "lng": -46.538330078125,
-    "country_code": "BR",
-    "paper_count": 1
-  },
-  {
     "id": "https://openalex.org/I71824836",
     "name": "Swiss Federal Laboratories for Materials Science and Technology",
     "lat": 47.397239685058594,
@@ -23325,14 +23349,6 @@
     "lat": 54.0,
     "lng": -6.416669845581055,
     "country_code": "IE",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I95634034",
-    "name": "Gazi University",
-    "lat": 39.91987,
-    "lng": 32.85427,
-    "country_code": "TR",
     "paper_count": 1
   },
   {
