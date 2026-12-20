@@ -4968,6 +4968,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I147280213",
+    "name": "Universidad Veracruzana",
+    "lat": 19.531240463256836,
+    "lng": -96.9158935546875,
+    "country_code": "MX",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I149218525",
     "name": "Ankara University",
     "lat": 39.91986846923828,
@@ -8144,6 +8152,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I106959904",
+    "name": "Florida Institute of Technology",
+    "lat": 28.08363,
+    "lng": -80.60811,
+    "country_code": "US",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I106969075",
     "name": "Idaho State University",
     "lat": 42.871299743652344,
@@ -9576,6 +9592,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I1332258667",
+    "name": "Cape Eleuthera Institute",
+    "lat": 25.05823,
+    "lng": -77.34306,
+    "country_code": "BS",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I1332460256",
     "name": "Wildlife Conservation Society",
     "lat": 40.714271545410156,
@@ -9628,6 +9652,14 @@
     "name": "Children's Hospital of Philadelphia",
     "lat": 39.9523811340332,
     "lng": -75.16361999511719,
+    "country_code": "US",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I1335927249",
+    "name": "United States Department of the Interior",
+    "lat": 38.89511,
+    "lng": -77.03637,
     "country_code": "US",
     "paper_count": 1
   },
@@ -10149,14 +10181,6 @@
     "lat": 12.971940040588379,
     "lng": 77.59368896484375,
     "country_code": "IN",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I147280213",
-    "name": "Universidad Veracruzana",
-    "lat": 19.531240463256836,
-    "lng": -96.9158935546875,
-    "country_code": "MX",
     "paper_count": 1
   },
   {
@@ -12605,6 +12629,14 @@
     "lat": 47.49835,
     "lng": 19.04045,
     "country_code": "HU",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I2799863703",
+    "name": "Kennedy Space Center",
+    "lat": 28.52454948425293,
+    "lng": -80.6813735961914,
+    "country_code": "US",
     "paper_count": 1
   },
   {
@@ -18936,6 +18968,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4210147167",
+    "name": "Bureau of Ocean Energy Management",
+    "lat": 38.89511,
+    "lng": -77.03637,
+    "country_code": "US",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4210147183",
     "name": "Farmland Irrigation Research Institute",
     "lat": 35.309326171875,
@@ -20672,6 +20712,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4388482710",
+    "name": "NUWC Newport Division",
+    "lat": 41.4901008605957,
+    "lng": -71.31282806396484,
+    "country_code": "US",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4388891793",
     "name": "Instituto Mixto de Investigaci\u00f3n en Biodiversidad",
     "lat": 43.25,
@@ -21421,6 +21469,14 @@
     "lat": 34.59845,
     "lng": 119.21556,
     "country_code": "CN",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I4405272231",
+    "name": "Georgia Aquarium",
+    "lat": 33.749,
+    "lng": -84.38798,
+    "country_code": "US",
     "paper_count": 1
   },
   {
