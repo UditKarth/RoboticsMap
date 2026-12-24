@@ -1592,6 +1592,14 @@
     "paper_count": 5
   },
   {
+    "id": "https://openalex.org/I129902397",
+    "name": "Dalhousie University",
+    "lat": 44.64269,
+    "lng": -63.57688,
+    "country_code": "CA",
+    "paper_count": 5
+  },
+  {
     "id": "https://openalex.org/I130769515",
     "name": "Pennsylvania State University",
     "lat": 40.79339,
@@ -2237,14 +2245,6 @@
     "lat": 51.215511322021484,
     "lng": 2.927000045776367,
     "country_code": "BE",
-    "paper_count": 4
-  },
-  {
-    "id": "https://openalex.org/I129902397",
-    "name": "Dalhousie University",
-    "lat": 44.64269,
-    "lng": -63.57688,
-    "country_code": "CA",
     "paper_count": 4
   },
   {
@@ -14949,6 +14949,14 @@
     "lat": 56.95088195800781,
     "lng": 24.12089729309082,
     "country_code": "LV",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I4210094118",
+    "name": "Universit\u00e4tsklinikum T\u00fcbingen",
+    "lat": 48.52266,
+    "lng": 9.05222,
+    "country_code": "DE",
     "paper_count": 1
   },
   {

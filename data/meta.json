@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-23",
-  "total_papers": 1280,
-  "total_institutions": 2943,
+  "last_updated": "2026-12-24",
+  "total_papers": 1281,
+  "total_institutions": 2944,
   "date_range": {
     "from": "2018-01-01",
     "to": "2026-01-01"
@@ -29,7 +29,7 @@
     },
     {
       "country_code": "CA",
-      "paper_count": 91
+      "paper_count": 92
     },
     {
       "country_code": "FR",
