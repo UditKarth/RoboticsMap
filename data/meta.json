@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-25",
-  "total_papers": 1281,
-  "total_institutions": 2944,
+  "last_updated": "2026-12-26",
+  "total_papers": 1295,
+  "total_institutions": 2956,
   "date_range": {
     "from": "2018-01-01",
     "to": "2026-01-01"
@@ -9,11 +9,11 @@
   "papers_by_country": [
     {
       "country_code": "US",
-      "paper_count": 344
+      "paper_count": 348
     },
     {
       "country_code": "CN",
-      "paper_count": 294
+      "paper_count": 298
     },
     {
       "country_code": "GB",
@@ -37,7 +37,7 @@
     },
     {
       "country_code": "ES",
-      "paper_count": 80
+      "paper_count": 82
     },
     {
       "country_code": "NL",
@@ -49,7 +49,7 @@
     },
     {
       "country_code": "CH",
-      "paper_count": 65
+      "paper_count": 66
     },
     {
       "country_code": "SE",
@@ -84,12 +84,12 @@
       "paper_count": 30
     },
     {
-      "country_code": "CZ",
+      "country_code": "PT",
       "paper_count": 28
     },
     {
-      "country_code": "PT",
-      "paper_count": 27
+      "country_code": "CZ",
+      "paper_count": 28
     },
     {
       "country_code": "ZA",
@@ -108,12 +108,12 @@
       "paper_count": 23
     },
     {
-      "country_code": "FI",
+      "country_code": "KR",
       "paper_count": 21
     },
     {
-      "country_code": "KR",
-      "paper_count": 20
+      "country_code": "FI",
+      "paper_count": 21
     },
     {
       "country_code": "MY",
@@ -220,6 +220,10 @@
       "paper_count": 7
     },
     {
+      "country_code": "VN",
+      "paper_count": 6
+    },
+    {
       "country_code": "SK",
       "paper_count": 6
     },
@@ -232,15 +236,19 @@
       "paper_count": 6
     },
     {
-      "country_code": "VN",
-      "paper_count": 5
-    },
-    {
       "country_code": "LT",
       "paper_count": 5
     },
     {
       "country_code": "KZ",
+      "paper_count": 5
+    },
+    {
+      "country_code": "JO",
+      "paper_count": 5
+    },
+    {
+      "country_code": "ET",
       "paper_count": 5
     },
     {
@@ -273,14 +281,6 @@
     },
     {
       "country_code": "ME",
-      "paper_count": 4
-    },
-    {
-      "country_code": "JO",
-      "paper_count": 4
-    },
-    {
-      "country_code": "ET",
       "paper_count": 4
     },
     {

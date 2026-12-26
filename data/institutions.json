@@ -5,7 +5,7 @@
     "lat": 39.9075,
     "lng": 116.39723,
     "country_code": "CN",
-    "paper_count": 67
+    "paper_count": 70
   },
   {
     "id": "https://openalex.org/I1294671590",
@@ -21,7 +21,7 @@
     "lat": 39.9075,
     "lng": 116.39723,
     "country_code": "CN",
-    "paper_count": 31
+    "paper_count": 32
   },
   {
     "id": "https://openalex.org/I913481162",
@@ -160,6 +160,14 @@
     "paper_count": 15
   },
   {
+    "id": "https://openalex.org/I134820265",
+    "name": "Consejo Superior de Investigaciones Cient\u00edficas",
+    "lat": 40.4165,
+    "lng": -3.70256,
+    "country_code": "ES",
+    "paper_count": 15
+  },
+  {
     "id": "https://openalex.org/I141945490",
     "name": "University of British Columbia",
     "lat": 49.24966,
@@ -189,14 +197,6 @@
     "lat": 55.67594,
     "lng": 12.56553,
     "country_code": "DK",
-    "paper_count": 14
-  },
-  {
-    "id": "https://openalex.org/I134820265",
-    "name": "Consejo Superior de Investigaciones Cient\u00edficas",
-    "lat": 40.4165,
-    "lng": -3.70256,
-    "country_code": "ES",
     "paper_count": 14
   },
   {
@@ -632,6 +632,14 @@
     "paper_count": 9
   },
   {
+    "id": "https://openalex.org/I76130692",
+    "name": "Zhejiang University",
+    "lat": 30.29365,
+    "lng": 120.16142,
+    "country_code": "CN",
+    "paper_count": 9
+  },
+  {
     "id": "https://openalex.org/I79619799",
     "name": "University of Birmingham",
     "lat": 52.48142,
@@ -909,14 +917,6 @@
     "lat": 42.3751,
     "lng": -71.10561,
     "country_code": "US",
-    "paper_count": 8
-  },
-  {
-    "id": "https://openalex.org/I76130692",
-    "name": "Zhejiang University",
-    "lat": 30.29365,
-    "lng": 120.16142,
-    "country_code": "CN",
     "paper_count": 8
   },
   {
@@ -1208,6 +1208,14 @@
     "paper_count": 7
   },
   {
+    "id": "https://openalex.org/I97565354",
+    "name": "University of Lausanne",
+    "lat": 46.516,
+    "lng": 6.63282,
+    "country_code": "CH",
+    "paper_count": 7
+  },
+  {
     "id": "https://openalex.org/I99464096",
     "name": "KU Leuven",
     "lat": 50.87958908081055,
@@ -1432,6 +1440,14 @@
     "paper_count": 6
   },
   {
+    "id": "https://openalex.org/I4210119653",
+    "name": "Institute of Urban Environment",
+    "lat": 24.47978973388672,
+    "lng": 118.08187103271484,
+    "country_code": "CN",
+    "paper_count": 6
+  },
+  {
     "id": "https://openalex.org/I4210128533",
     "name": "State Key Joint Laboratory of Environment Simulation and Pollution Control",
     "lat": 39.92256164550781,
@@ -1461,6 +1477,14 @@
     "lat": 53.56779479980469,
     "lng": 9.975467681884766,
     "country_code": "DE",
+    "paper_count": 6
+  },
+  {
+    "id": "https://openalex.org/I4387153223",
+    "name": "State Key Laboratory of Urban and Regional Ecology",
+    "lat": 39.907501220703125,
+    "lng": 116.39723205566406,
+    "country_code": "",
     "paper_count": 6
   },
   {
@@ -1504,6 +1528,14 @@
     "paper_count": 6
   },
   {
+    "id": "https://openalex.org/I76214153",
+    "name": "Lanzhou University",
+    "lat": 36.057010650634766,
+    "lng": 103.8398666381836,
+    "country_code": "CN",
+    "paper_count": 6
+  },
+  {
     "id": "https://openalex.org/I78037679",
     "name": "UiT The Arctic University of Norway",
     "lat": 69.6489,
@@ -1533,14 +1565,6 @@
     "lat": 38.116600036621094,
     "lng": 13.36359977722168,
     "country_code": "IT",
-    "paper_count": 6
-  },
-  {
-    "id": "https://openalex.org/I97565354",
-    "name": "University of Lausanne",
-    "lat": 46.516,
-    "lng": 6.63282,
-    "country_code": "CH",
     "paper_count": 6
   },
   {
@@ -1653,6 +1677,14 @@
     "lat": 33.599998474121094,
     "lng": 130.4166717529297,
     "country_code": "JP",
+    "paper_count": 5
+  },
+  {
+    "id": "https://openalex.org/I141596103",
+    "name": "University of Lisbon",
+    "lat": 38.72509,
+    "lng": -9.1498,
+    "country_code": "PT",
     "paper_count": 5
   },
   {
@@ -1864,14 +1896,6 @@
     "paper_count": 5
   },
   {
-    "id": "https://openalex.org/I4210119653",
-    "name": "Institute of Urban Environment",
-    "lat": 24.47978973388672,
-    "lng": 118.08187103271484,
-    "country_code": "CN",
-    "paper_count": 5
-  },
-  {
     "id": "https://openalex.org/I4210123196",
     "name": "Zhejiang Environmental Monitoring Center",
     "lat": 30.279094696044922,
@@ -1960,14 +1984,6 @@
     "paper_count": 5
   },
   {
-    "id": "https://openalex.org/I4387153223",
-    "name": "State Key Laboratory of Urban and Regional Ecology",
-    "lat": 39.907501220703125,
-    "lng": 116.39723205566406,
-    "country_code": "",
-    "paper_count": 5
-  },
-  {
     "id": "https://openalex.org/I52357470",
     "name": "The Ohio State University",
     "lat": 39.96118,
@@ -2029,14 +2045,6 @@
     "lat": 21.49012,
     "lng": 39.18624,
     "country_code": "SA",
-    "paper_count": 5
-  },
-  {
-    "id": "https://openalex.org/I76214153",
-    "name": "Lanzhou University",
-    "lat": 36.057010650634766,
-    "lng": 103.8398666381836,
-    "country_code": "CN",
     "paper_count": 5
   },
   {
@@ -2320,14 +2328,6 @@
     "paper_count": 4
   },
   {
-    "id": "https://openalex.org/I141596103",
-    "name": "University of Lisbon",
-    "lat": 38.72509,
-    "lng": -9.1498,
-    "country_code": "PT",
-    "paper_count": 4
-  },
-  {
     "id": "https://openalex.org/I14243506",
     "name": "Hong Kong Polytechnic University",
     "lat": 22.27832,
@@ -2504,6 +2504,14 @@
     "paper_count": 4
   },
   {
+    "id": "https://openalex.org/I173911158",
+    "name": "Iowa State University",
+    "lat": 42.03471,
+    "lng": -93.61994,
+    "country_code": "US",
+    "paper_count": 4
+  },
+  {
     "id": "https://openalex.org/I18014758",
     "name": "Simon Fraser University",
     "lat": 49.26636,
@@ -2584,6 +2592,14 @@
     "paper_count": 4
   },
   {
+    "id": "https://openalex.org/I197347611",
+    "name": "Korea University",
+    "lat": 37.566,
+    "lng": 126.9784,
+    "country_code": "KR",
+    "paper_count": 4
+  },
+  {
     "id": "https://openalex.org/I199691007",
     "name": "Brazilian Agricultural Research Corporation",
     "lat": -15.71048641204834,
@@ -2653,6 +2669,14 @@
     "lat": 25.774269104003906,
     "lng": -80.19365692138672,
     "country_code": "US",
+    "paper_count": 4
+  },
+  {
+    "id": "https://openalex.org/I3045169105",
+    "name": "Southern University of Science and Technology",
+    "lat": 22.54554,
+    "lng": 114.0683,
+    "country_code": "CN",
     "paper_count": 4
   },
   {
@@ -2733,6 +2757,14 @@
     "lat": 48.85341,
     "lng": 2.3488,
     "country_code": "FR",
+    "paper_count": 4
+  },
+  {
+    "id": "https://openalex.org/I4210120696",
+    "name": "South China Botanical Garden",
+    "lat": 23.116670608520508,
+    "lng": 113.25,
+    "country_code": "CN",
     "paper_count": 4
   },
   {
@@ -3360,14 +3392,6 @@
     "paper_count": 3
   },
   {
-    "id": "https://openalex.org/I173911158",
-    "name": "Iowa State University",
-    "lat": 42.03471,
-    "lng": -93.61994,
-    "country_code": "US",
-    "paper_count": 3
-  },
-  {
     "id": "https://openalex.org/I17626003",
     "name": "University of Rhode Island",
     "lat": 41.48038,
@@ -3461,14 +3485,6 @@
     "lat": 43.88,
     "lng": 125.32278,
     "country_code": "CN",
-    "paper_count": 3
-  },
-  {
-    "id": "https://openalex.org/I197347611",
-    "name": "Korea University",
-    "lat": 37.566,
-    "lng": 126.9784,
-    "country_code": "KR",
     "paper_count": 3
   },
   {
@@ -3613,14 +3629,6 @@
     "lat": -12.461130142211914,
     "lng": 130.8418426513672,
     "country_code": "AU",
-    "paper_count": 3
-  },
-  {
-    "id": "https://openalex.org/I3045169105",
-    "name": "Southern University of Science and Technology",
-    "lat": 22.54554,
-    "lng": 114.0683,
-    "country_code": "CN",
     "paper_count": 3
   },
   {
@@ -3805,14 +3813,6 @@
     "lat": 40.416500091552734,
     "lng": -3.7025599479675293,
     "country_code": "ES",
-    "paper_count": 3
-  },
-  {
-    "id": "https://openalex.org/I4210120696",
-    "name": "South China Botanical Garden",
-    "lat": 23.116670608520508,
-    "lng": 113.25,
-    "country_code": "CN",
     "paper_count": 3
   },
   {
@@ -4248,6 +4248,14 @@
     "paper_count": 3
   },
   {
+    "id": "https://openalex.org/I74973139",
+    "name": "Carnegie Mellon University",
+    "lat": 40.44062,
+    "lng": -79.99589,
+    "country_code": "US",
+    "paper_count": 3
+  },
+  {
     "id": "https://openalex.org/I75092371",
     "name": "University of Hradec Kr\u00e1lov\u00e9",
     "lat": 50.209228515625,
@@ -4341,6 +4349,14 @@
     "lat": -23.5475,
     "lng": -46.63611,
     "country_code": "BR",
+    "paper_count": 3
+  },
+  {
+    "id": "https://openalex.org/I8833935",
+    "name": "Universidad de Le\u00f3n",
+    "lat": 42.60002899169922,
+    "lng": -5.570320129394531,
+    "country_code": "ES",
     "paper_count": 3
   },
   {
@@ -5085,6 +5101,14 @@
     "lat": 26.325990676879883,
     "lng": 43.974971771240234,
     "country_code": "SA",
+    "paper_count": 2
+  },
+  {
+    "id": "https://openalex.org/I156983542",
+    "name": "Jordan University of Science and Technology",
+    "lat": 32.55556,
+    "lng": 35.85,
+    "country_code": "JO",
     "paper_count": 2
   },
   {
@@ -5856,6 +5880,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I2801357902",
+    "name": "Instituto de Salud Carlos III",
+    "lat": 40.416500091552734,
+    "lng": -3.7025599479675293,
+    "country_code": "ES",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I2801454379",
     "name": "Xishuangbanna Tropical Botanical Garden",
     "lat": 21.93402862548828,
@@ -6412,6 +6444,22 @@
     "name": "Instituto Nacional de Investigaci\u00f3n y Tecnolog\u00eda Agraria y Alimentaria",
     "lat": 40.416500091552734,
     "lng": -3.7025599479675293,
+    "country_code": "ES",
+    "paper_count": 2
+  },
+  {
+    "id": "https://openalex.org/I4210106702",
+    "name": "Instituto de Agroqu\u00edmica y Tecnolog\u00eda de Alimentos",
+    "lat": 39.502628326416016,
+    "lng": -0.44078999757766724,
+    "country_code": "ES",
+    "paper_count": 2
+  },
+  {
+    "id": "https://openalex.org/I4210107500",
+    "name": "Instituto de Investigaci\u00f3n en Recursos Cineg\u00e9ticos",
+    "lat": 38.98625946044922,
+    "lng": -3.929069995880127,
     "country_code": "ES",
     "paper_count": 2
   },
@@ -7544,14 +7592,6 @@
     "paper_count": 2
   },
   {
-    "id": "https://openalex.org/I74973139",
-    "name": "Carnegie Mellon University",
-    "lat": 40.44062,
-    "lng": -79.99589,
-    "country_code": "US",
-    "paper_count": 2
-  },
-  {
     "id": "https://openalex.org/I75900474",
     "name": "Hubei University",
     "lat": 30.583330154418945,
@@ -7700,14 +7740,6 @@
     "name": "Universidad de Navarra",
     "lat": 42.81687,
     "lng": -1.64323,
-    "country_code": "ES",
-    "paper_count": 2
-  },
-  {
-    "id": "https://openalex.org/I8833935",
-    "name": "Universidad de Le\u00f3n",
-    "lat": 42.60002899169922,
-    "lng": -5.570320129394531,
     "country_code": "ES",
     "paper_count": 2
   },
@@ -8461,6 +8493,14 @@
     "lat": 41.930118560791016,
     "lng": 2.2548599243164062,
     "country_code": "ES",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I115475287",
+    "name": "Oklahoma State University",
+    "lat": 36.11561,
+    "lng": -97.05837,
+    "country_code": "US",
     "paper_count": 1
   },
   {
@@ -10405,14 +10445,6 @@
     "lat": 43.06666946411133,
     "lng": 141.35000610351562,
     "country_code": "JP",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I156983542",
-    "name": "Jordan University of Science and Technology",
-    "lat": 32.55556,
-    "lng": 35.85,
-    "country_code": "JO",
     "paper_count": 1
   },
   {
@@ -13008,14 +13040,6 @@
     "paper_count": 1
   },
   {
-    "id": "https://openalex.org/I2801357902",
-    "name": "Instituto de Salud Carlos III",
-    "lat": 40.416500091552734,
-    "lng": -3.7025599479675293,
-    "country_code": "ES",
-    "paper_count": 1
-  },
-  {
     "id": "https://openalex.org/I2801404133",
     "name": "New York State Department of Agriculture and Markets",
     "lat": 42.73426055908203,
@@ -13341,6 +13365,14 @@
     "lat": 47.49835,
     "lng": 19.04045,
     "country_code": "HU",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I2802876690",
+    "name": "Center for Study of Science Technology and Policy",
+    "lat": 12.97194,
+    "lng": 77.59369,
+    "country_code": "IN",
     "paper_count": 1
   },
   {
@@ -15920,14 +15952,6 @@
     "paper_count": 1
   },
   {
-    "id": "https://openalex.org/I4210106702",
-    "name": "Instituto de Agroqu\u00edmica y Tecnolog\u00eda de Alimentos",
-    "lat": 39.502628326416016,
-    "lng": -0.44078999757766724,
-    "country_code": "ES",
-    "paper_count": 1
-  },
-  {
     "id": "https://openalex.org/I4210106793",
     "name": "Cotton Research Institute",
     "lat": 39.907501220703125,
@@ -16005,14 +16029,6 @@
     "lat": 11.59364,
     "lng": 37.39077,
     "country_code": "ET",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I4210107500",
-    "name": "Instituto de Investigaci\u00f3n en Recursos Cineg\u00e9ticos",
-    "lat": 38.98625946044922,
-    "lng": -3.929069995880127,
-    "country_code": "ES",
     "paper_count": 1
   },
   {
@@ -17312,6 +17328,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4210124651",
+    "name": "Phenikaa University",
+    "lat": 21.0245,
+    "lng": 105.84117,
+    "country_code": "VN",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4210124748",
     "name": "Institute of Mountain Hazards and Environment",
     "lat": 30.630821228027344,
@@ -18261,6 +18285,14 @@
     "lat": 23.358001708984375,
     "lng": 85.24577331542969,
     "country_code": "IN",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I4210136793",
+    "name": "Peng Cheng Laboratory",
+    "lat": 22.54554,
+    "lng": 114.0683,
+    "country_code": "CN",
     "paper_count": 1
   },
   {
@@ -20400,6 +20432,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4210166295",
+    "name": "Instituto de Ganader\u00eda de Monta\u00f1a",
+    "lat": 42.48115921020508,
+    "lng": -5.532949924468994,
+    "country_code": "ES",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4210166371",
     "name": "Czech Academy of Sciences, Institute of Physiology",
     "lat": 50.08804,
@@ -21096,6 +21136,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4403928383",
+    "name": "Ethiopian Forestry Development",
+    "lat": 9.024970054626465,
+    "lng": 38.746891021728516,
+    "country_code": "ET",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4403928417",
     "name": "Southern California Coastal Ocean Observing System",
     "lat": 32.84727096557617,
@@ -21141,6 +21189,14 @@
     "lat": 41.38879,
     "lng": 2.15899,
     "country_code": "ES",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I4405253863",
+    "name": "Centro de Investiga\u00e7\u00e3o Interdisciplinar em Sanidade Animal",
+    "lat": 38.71667,
+    "lng": -9.13333,
+    "country_code": "PT",
     "paper_count": 1
   },
   {
@@ -21424,6 +21480,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4405268343",
+    "name": "Centro de Investigaci\u00f3n Biom\u00e9dica en Red Enfermedades Infecciosas",
+    "lat": 40.4165,
+    "lng": -3.70256,
+    "country_code": "ES",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4405268573",
     "name": "Institute of Public Health, University of Porto",
     "lat": 41.1485,
@@ -21500,6 +21564,14 @@
     "name": "Collaborative Innovation Center for Water Treatment Technology and Materials",
     "lat": 31.30408,
     "lng": 120.59538,
+    "country_code": "CN",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I4405270709",
+    "name": "Key Laboratory of Bioresource Protection and Utilization of Anhui Province",
+    "lat": 31.35259,
+    "lng": 118.42947,
     "country_code": "CN",
     "paper_count": 1
   },
@@ -21752,6 +21824,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4405294184",
+    "name": "National Biodiversity Future Center",
+    "lat": 38.1166,
+    "lng": 13.3636,
+    "country_code": "IT",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4405294321",
     "name": "Marine Megafauna Conservation Organisation",
     "lat": -20.03301,
@@ -21789,6 +21869,14 @@
     "lat": 31.222219467163086,
     "lng": 121.45806121826172,
     "country_code": "CN",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I44854399",
+    "name": "University of Southern Mississippi",
+    "lat": 31.327119827270508,
+    "lng": -89.29033660888672,
+    "country_code": "US",
     "paper_count": 1
   },
   {
@@ -23453,6 +23541,14 @@
     "lat": 26.51264762878418,
     "lng": 80.23287963867188,
     "country_code": "IN",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I94310126",
+    "name": "Shanxi Normal University",
+    "lat": 37.86943817138672,
+    "lng": 112.5602798461914,
+    "country_code": "CN",
     "paper_count": 1
   },
   {
