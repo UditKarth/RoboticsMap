@@ -7600,6 +7600,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I76253773",
+    "name": "Central Agricultural University",
+    "lat": 24.80805015563965,
+    "lng": 93.94419860839844,
+    "country_code": "IN",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I78650965",
     "name": "Technische Universit\u00e4t Dresden",
     "lat": 51.05089,
@@ -11157,6 +11165,14 @@
     "lat": 21.270280838012695,
     "lng": 40.415828704833984,
     "country_code": "SA",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I179420787",
+    "name": "Indian Council of Agricultural Research",
+    "lat": 28.62137,
+    "lng": 77.2148,
+    "country_code": "IN",
     "paper_count": 1
   },
   {
@@ -16333,6 +16349,14 @@
     "lat": 31.19031524658203,
     "lng": 121.5882797241211,
     "country_code": "CN",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I4210111975",
+    "name": "ICAR Research Complex for NEH Region",
+    "lat": 25.5,
+    "lng": 91.33333,
+    "country_code": "IN",
     "paper_count": 1
   },
   {
@@ -22861,14 +22885,6 @@
     "lat": 22.3384,
     "lng": 91.83168,
     "country_code": "BD",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I76253773",
-    "name": "Central Agricultural University",
-    "lat": 24.80805015563965,
-    "lng": 93.94419860839844,
-    "country_code": "IN",
     "paper_count": 1
   },
   {
