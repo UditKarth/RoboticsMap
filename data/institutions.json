@@ -840,6 +840,14 @@
     "paper_count": 8
   },
   {
+    "id": "https://openalex.org/I204778367",
+    "name": "Norwegian University of Science and Technology",
+    "lat": 63.43049,
+    "lng": 10.39506,
+    "country_code": "NO",
+    "paper_count": 8
+  },
+  {
     "id": "https://openalex.org/I205984670",
     "name": "Czech University of Life Sciences Prague",
     "lat": 50.08804,
@@ -1061,14 +1069,6 @@
     "lat": 40.34872,
     "lng": -74.65905,
     "country_code": "US",
-    "paper_count": 7
-  },
-  {
-    "id": "https://openalex.org/I204778367",
-    "name": "Norwegian University of Science and Technology",
-    "lat": 63.43049,
-    "lng": 10.39506,
-    "country_code": "NO",
     "paper_count": 7
   },
   {
@@ -3568,6 +3568,14 @@
     "paper_count": 3
   },
   {
+    "id": "https://openalex.org/I25355098",
+    "name": "Chang'an University",
+    "lat": 34.258331298828125,
+    "lng": 108.9286117553711,
+    "country_code": "CN",
+    "paper_count": 3
+  },
+  {
     "id": "https://openalex.org/I25399270",
     "name": "Southwest Forestry University",
     "lat": 25.038890838623047,
@@ -5797,14 +5805,6 @@
     "lat": 38.72509,
     "lng": -9.1498,
     "country_code": "PT",
-    "paper_count": 2
-  },
-  {
-    "id": "https://openalex.org/I25355098",
-    "name": "Chang'an University",
-    "lat": 34.258331298828125,
-    "lng": 108.9286117553711,
-    "country_code": "CN",
     "paper_count": 2
   },
   {

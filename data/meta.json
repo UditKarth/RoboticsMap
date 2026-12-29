@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28",
-  "total_papers": 1296,
+  "last_updated": "2026-12-29",
+  "total_papers": 1297,
   "total_institutions": 2958,
   "date_range": {
     "from": "2018-01-01",
@@ -13,7 +13,7 @@
     },
     {
       "country_code": "CN",
-      "paper_count": 298
+      "paper_count": 299
     },
     {
       "country_code": "GB",
@@ -73,7 +73,7 @@
     },
     {
       "country_code": "NO",
-      "paper_count": 41
+      "paper_count": 42
     },
     {
       "country_code": "DK",
