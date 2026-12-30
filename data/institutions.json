@@ -216,6 +216,14 @@
     "paper_count": 14
   },
   {
+    "id": "https://openalex.org/I4210138501",
+    "name": "Chinese Academy of Agricultural Sciences",
+    "lat": 39.907501220703125,
+    "lng": 116.39723205566406,
+    "country_code": "CN",
+    "paper_count": 14
+  },
+  {
     "id": "https://openalex.org/I47508984",
     "name": "Imperial College London",
     "lat": 51.50853,
@@ -272,14 +280,6 @@
     "paper_count": 13
   },
   {
-    "id": "https://openalex.org/I4210138501",
-    "name": "Chinese Academy of Agricultural Sciences",
-    "lat": 39.907501220703125,
-    "lng": 116.39723205566406,
-    "country_code": "CN",
-    "paper_count": 13
-  },
-  {
     "id": "https://openalex.org/I865915315",
     "name": "Vrije Universiteit Amsterdam",
     "lat": 52.37403,
@@ -317,6 +317,14 @@
     "lat": -33.86785,
     "lng": 151.20732,
     "country_code": "AU",
+    "paper_count": 12
+  },
+  {
+    "id": "https://openalex.org/I4210151987",
+    "name": "Ministry of Agriculture and Rural Affairs",
+    "lat": 39.9075,
+    "lng": 116.39723,
+    "country_code": "CN",
     "paper_count": 12
   },
   {
@@ -397,14 +405,6 @@
     "lat": 48.85341,
     "lng": 2.3488,
     "country_code": "FR",
-    "paper_count": 11
-  },
-  {
-    "id": "https://openalex.org/I4210151987",
-    "name": "Ministry of Agriculture and Rural Affairs",
-    "lat": 39.9075,
-    "lng": 116.39723,
-    "country_code": "CN",
     "paper_count": 11
   },
   {
@@ -2240,6 +2240,14 @@
     "paper_count": 4
   },
   {
+    "id": "https://openalex.org/I1284762954",
+    "name": "Zhejiang A & F University",
+    "lat": 30.23333,
+    "lng": 119.71667,
+    "country_code": "CN",
+    "paper_count": 4
+  },
+  {
     "id": "https://openalex.org/I1293035123",
     "name": "Met Office",
     "lat": 50.7236,
@@ -3085,14 +3093,6 @@
     "lat": 41.673641204833984,
     "lng": -88.0017318725586,
     "country_code": "US",
-    "paper_count": 3
-  },
-  {
-    "id": "https://openalex.org/I1284762954",
-    "name": "Zhejiang A & F University",
-    "lat": 30.23333,
-    "lng": 119.71667,
-    "country_code": "CN",
     "paper_count": 3
   },
   {
@@ -4189,6 +4189,14 @@
     "lat": 40.64427,
     "lng": -8.64554,
     "country_code": "PT",
+    "paper_count": 3
+  },
+  {
+    "id": "https://openalex.org/I62318514",
+    "name": "University of Duisburg-Essen",
+    "lat": 51.45656967163086,
+    "lng": 7.012279987335205,
+    "country_code": "DE",
     "paper_count": 3
   },
   {
@@ -5592,6 +5600,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I198105771",
+    "name": "Kasetsart University",
+    "lat": 13.75398,
+    "lng": 100.50144,
+    "country_code": "TH",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I200284239",
     "name": "Universidade de Santiago de Compostela",
     "lat": 42.88051986694336,
@@ -6176,6 +6192,14 @@
     "paper_count": 2
   },
   {
+    "id": "https://openalex.org/I4210087107",
+    "name": "Jiangsu Academy of Agricultural Sciences",
+    "lat": 32.06167,
+    "lng": 118.77778,
+    "country_code": "CN",
+    "paper_count": 2
+  },
+  {
     "id": "https://openalex.org/I4210087209",
     "name": "Ecosyst\u00e8mes, Biodiversit\u00e9, Evolution",
     "lat": 48.11198,
@@ -6389,6 +6413,14 @@
     "lat": 53.11038589477539,
     "lng": 8.84748363494873,
     "country_code": "DE",
+    "paper_count": 2
+  },
+  {
+    "id": "https://openalex.org/I4210103266",
+    "name": "Deltares",
+    "lat": 52.00667190551758,
+    "lng": 4.355559825897217,
+    "country_code": "NL",
     "paper_count": 2
   },
   {
@@ -7445,14 +7477,6 @@
     "lat": 39.47391128540039,
     "lng": -0.3796600103378296,
     "country_code": "ES",
-    "paper_count": 2
-  },
-  {
-    "id": "https://openalex.org/I62318514",
-    "name": "University of Duisburg-Essen",
-    "lat": 51.45656967163086,
-    "lng": 7.012279987335205,
-    "country_code": "DE",
     "paper_count": 2
   },
   {
@@ -11760,14 +11784,6 @@
     "paper_count": 1
   },
   {
-    "id": "https://openalex.org/I198105771",
-    "name": "Kasetsart University",
-    "lat": 13.75398,
-    "lng": 100.50144,
-    "country_code": "TH",
-    "paper_count": 1
-  },
-  {
     "id": "https://openalex.org/I198243066",
     "name": "Universidad Nacional",
     "lat": 10.00236,
@@ -14384,14 +14400,6 @@
     "paper_count": 1
   },
   {
-    "id": "https://openalex.org/I4210087107",
-    "name": "Jiangsu Academy of Agricultural Sciences",
-    "lat": 32.06167,
-    "lng": 118.77778,
-    "country_code": "CN",
-    "paper_count": 1
-  },
-  {
     "id": "https://openalex.org/I4210087127",
     "name": "Maladies Infectieuses et Vecteurs: \u00c9cologie, G\u00e9n\u00e9tique, \u00c9volution et Contr\u00f4le",
     "lat": 43.61093,
@@ -15701,14 +15709,6 @@
     "lat": 38.028724670410156,
     "lng": 114.5347900390625,
     "country_code": "CN",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I4210103266",
-    "name": "Deltares",
-    "lat": 52.00667190551758,
-    "lng": 4.355559825897217,
-    "country_code": "NL",
     "paper_count": 1
   },
   {
@@ -19232,6 +19232,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I4210149916",
+    "name": "Tea Research Institute",
+    "lat": 30.2812557220459,
+    "lng": 120.1512451171875,
+    "country_code": "CN",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I4210149923",
     "name": "Severtsov Institute of Ecology and Evolution",
     "lat": 55.710792541503906,
@@ -22021,6 +22029,14 @@
     "lat": 38.6910514831543,
     "lng": -9.310850143432617,
     "country_code": "PT",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I48076826",
+    "name": "Chiang Mai University",
+    "lat": 18.79038,
+    "lng": 98.98468,
+    "country_code": "TH",
     "paper_count": 1
   },
   {
