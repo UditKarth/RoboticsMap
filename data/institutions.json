@@ -440,6 +440,14 @@
     "paper_count": 11
   },
   {
+    "id": "https://openalex.org/I127251866",
+    "name": "Alfred-Wegener-Institut Helmholtz-Zentrum f\u00fcr Polar- und Meeresforschung",
+    "lat": 53.53615188598633,
+    "lng": 8.59298038482666,
+    "country_code": "DE",
+    "paper_count": 10
+  },
+  {
     "id": "https://openalex.org/I1281210470",
     "name": "CSIRO Oceans and Atmosphere",
     "lat": -35.28346,
@@ -550,14 +558,6 @@
     "lng": -3.19648,
     "country_code": "GB",
     "paper_count": 10
-  },
-  {
-    "id": "https://openalex.org/I127251866",
-    "name": "Alfred-Wegener-Institut Helmholtz-Zentrum f\u00fcr Polar- und Meeresforschung",
-    "lat": 53.53615188598633,
-    "lng": 8.59298038482666,
-    "country_code": "DE",
-    "paper_count": 9
   },
   {
     "id": "https://openalex.org/I149704539",
@@ -1048,6 +1048,14 @@
     "paper_count": 7
   },
   {
+    "id": "https://openalex.org/I176453806",
+    "name": "University of Potsdam",
+    "lat": 52.39886,
+    "lng": 13.06566,
+    "country_code": "DE",
+    "paper_count": 7
+  },
+  {
     "id": "https://openalex.org/I195731000",
     "name": "Universit\u00e9 de Versailles Saint-Quentin-en-Yvelines",
     "lat": 48.80359,
@@ -1309,14 +1317,6 @@
     "lat": 39.47391128540039,
     "lng": -0.3796600103378296,
     "country_code": "ES",
-    "paper_count": 6
-  },
-  {
-    "id": "https://openalex.org/I176453806",
-    "name": "University of Potsdam",
-    "lat": 52.39886,
-    "lng": 13.06566,
-    "country_code": "DE",
     "paper_count": 6
   },
   {
