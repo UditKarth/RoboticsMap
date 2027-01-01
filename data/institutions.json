@@ -936,6 +936,14 @@
     "paper_count": 8
   },
   {
+    "id": "https://openalex.org/I78577930",
+    "name": "Columbia University",
+    "lat": 40.71427,
+    "lng": -74.00597,
+    "country_code": "US",
+    "paper_count": 8
+  },
+  {
     "id": "https://openalex.org/I859038795",
     "name": "Virginia Tech",
     "lat": 37.22957,
@@ -1173,14 +1181,6 @@
     "lat": 52.52437,
     "lng": 13.41053,
     "country_code": "DE",
-    "paper_count": 7
-  },
-  {
-    "id": "https://openalex.org/I78577930",
-    "name": "Columbia University",
-    "lat": 40.71427,
-    "lng": -74.00597,
-    "country_code": "US",
     "paper_count": 7
   },
   {
@@ -2616,6 +2616,14 @@
     "paper_count": 4
   },
   {
+    "id": "https://openalex.org/I205237279",
+    "name": "Nankai University",
+    "lat": 39.14221954345703,
+    "lng": 117.17666625976562,
+    "country_code": "CN",
+    "paper_count": 4
+  },
+  {
     "id": "https://openalex.org/I22299242",
     "name": "Kyoto University",
     "lat": 35.02106857299805,
@@ -3517,14 +3525,6 @@
     "lat": 50.85045,
     "lng": 4.34878,
     "country_code": "BE",
-    "paper_count": 3
-  },
-  {
-    "id": "https://openalex.org/I205237279",
-    "name": "Nankai University",
-    "lat": 39.14221954345703,
-    "lng": 117.17666625976562,
-    "country_code": "CN",
     "paper_count": 3
   },
   {
@@ -5461,6 +5461,14 @@
     "lat": 30.06262969970703,
     "lng": 31.249670028686523,
     "country_code": "EG",
+    "paper_count": 2
+  },
+  {
+    "id": "https://openalex.org/I184843921",
+    "name": "Hebei University of Technology",
+    "lat": 39.14221954345703,
+    "lng": 117.17666625976562,
+    "country_code": "CN",
     "paper_count": 2
   },
   {
@@ -10336,6 +10344,14 @@
     "paper_count": 1
   },
   {
+    "id": "https://openalex.org/I15062923",
+    "name": "Tianjin Normal University",
+    "lat": 39.14222,
+    "lng": 117.17667,
+    "country_code": "CN",
+    "paper_count": 1
+  },
+  {
     "id": "https://openalex.org/I150729083",
     "name": "Universidade de Bras\u00edlia",
     "lat": -15.77972,
@@ -11389,14 +11405,6 @@
     "lat": -23.547500610351562,
     "lng": -46.6361083984375,
     "country_code": "BR",
-    "paper_count": 1
-  },
-  {
-    "id": "https://openalex.org/I184843921",
-    "name": "Hebei University of Technology",
-    "lat": 39.14221954345703,
-    "lng": 117.17666625976562,
-    "country_code": "CN",
     "paper_count": 1
   },
   {
@@ -16781,6 +16789,14 @@
     "lat": 7.338753700256348,
     "lng": 134.4659423828125,
     "country_code": "PW",
+    "paper_count": 1
+  },
+  {
+    "id": "https://openalex.org/I4210117826",
+    "name": "Hebei University of Environmental Engineering",
+    "lat": 39.94104,
+    "lng": 119.58936,
+    "country_code": "CN",
     "paper_count": 1
   },
   {
